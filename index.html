@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pushkar Avhad | Network &amp; Security Engineer Portfolio</title>
+
+  <!-- EXTERNAL STYLESHEET: All dark theme, colors, and layout rules are in style.css -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- CURSOR LIGHT OVERLAY: Styled in style.css (#cursor-light) and moved by script.js -->
+  <div id="cursor-light"></div>
+
+  <!-- =====================================================================
+       TOP NAVIGATION BAR
+       Edit section links, brand name, or the Resume PDF link here
+  ====================================================================== -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="logo">Pushkar<span>.sec</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <!-- RESUME PDF BUTTON: Opens your resume directly in Google Drive -->
+      <a href="https://drive.google.com/file/d/1GdJTfLdryzFpIVLMfZ695oeYIeX--VE5/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-primary">Resume (PDF)</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ===================================================================
+         HERO / PROFILE SUMMARY SECTION
+         Edit your headline, job role, summary, and main profile links here
+    ==================================================================== -->
+    <section id="about" class="hero" style="border-top: none;">
+      <div>
+        <!-- AVAILABILITY BADGE -->
+        <div class="status-badge">
+          <span class="pulse-dot"></span>
+          Open to Networking &amp; Security Internships
+        </div>
+
+        <!-- MAIN NAME & ROLE HEADLINE -->
+        <h1>Hi, I'm <span>Pushkar Avhad</span></h1>
+        <div class="role-subtitle">Aspiring Network Engineer | Network Security Engineer</div>
+
+        <!-- PROFILE SUMMARY PARAGRAPH -->
+        <p class="hero-desc">
+          Motivated Computer Science undergraduate with foundational knowledge of Computer Networking, Network Security, Linux, and Python programming. Experienced in building security-focused tools including real-time packet analyzers with Scapy/FastAPI and Cisco IOS/firewall configuration auditors. Familiar with OSI &amp; TCP/IP models, IPv4 subnetting, and SSH log analysis.
+        </p>
+
+        <!-- HERO ACTION BUTTONS (PROJECTS, RESUME PDF, LINKEDIN, MAIN GITHUB) -->
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="https://drive.google.com/file/d/1GdJTfLdryzFpIVLMfZ695oeYIeX--VE5/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-outline">View / Download Resume &nearr;</a>
+          <a href="https://www.linkedin.com/in/pushkar-avhad-691160331/" target="_blank" class="btn-outline">LinkedIn &nearr;</a>
+          <a href="https://github.com/Pushkar15062007" target="_blank" class="btn-outline">GitHub &nearr;</a>
+        </div>
+      </div>
+
+      <!-- QUICK PROFILE SUMMARY CARD (RIGHT SIDE OF HERO) -->
+      <div class="profile-card">
+        <div class="profile-header">
+          <div class="avatar">PA</div>
+          <div>
+            <div class="profile-name">Pushkar Avhad</div>
+            <div class="profile-location">Mumbai, Maharashtra</div>
+          </div>
+        </div>
+        <div class="info-grid">
+          <div class="info-box">
+            <div class="info-label">Domain</div>
+            <div class="info-value">Networking &amp; Security</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">Branch</div>
+            <div class="info-value">B.Sc. Computer Science</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">Current Year</div>
+            <div class="info-value">Third Year (TY B.Sc.)</div>
+          </div>
+          <div class="info-box">
+            <div class="info-label">Core Tools</div>
+            <div class="info-value">Python, Linux, Scapy</div>
+          </div>
+        </div>
+
+        <!-- DIRECT LINKEDIN & MAIN GITHUB LINKS INSIDE PROFILE CARD -->
+        <div class="profile-social-row">
+          <a href="https://www.linkedin.com/in/pushkar-avhad-691160331/" target="_blank" class="btn-outline profile-social-btn">LinkedIn Profile &nearr;</a>
+          <a href="https://github.com/Pushkar15062007" target="_blank" class="btn-outline profile-social-btn">Main GitHub &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PROJECTS SECTION
+         To add a new project, duplicate one <div class="card">...</div> block
+         and update the title, bullet points, tech tags, and GitHub URL.
+    ==================================================================== -->
+    <section id="projects">
+      <div class="section-header">
+        <div class="section-tag">Hands-On Work</div>
+        <h2 class="section-title">Project Experience</h2>
+      </div>
+
+      <div class="projects-grid">
+        <!-- PROJECT 1: NETMIND-AI -->
+        <div class="card">
+          <span class="project-type">Academic / Personal Project</span>
+          <h3 class="project-title">NetMind-AI</h3>
+          <div class="project-sub">Network Engineering &amp; Security Assistant</div>
+          <ul class="project-points">
+            <li>Developed a web-based network diagnostics and security auditing platform combining deterministic Python parsers with AI explanations.</li>
+            <li>Built Cisco IOS and Linux firewall (iptables/UFW) auditors to detect plaintext passwords, Telnet usage, and permissive ACLs.</li>
+            <li>Implemented an SSH auth.log brute-force analyzer, bounded Ping/DNS/Route troubleshooting, and automated PDF audit reporting.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Flask</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">SQLAlchemy</span>
+            <span class="tag">Bootstrap 5</span>
+            <span class="tag">ReportLab</span>
+          </div>
+          <a href="https://github.com/Pushkar15062007/NetMind-AI" target="_blank" class="btn-outline">View on GitHub &nearr;</a>
+        </div>
+
+        <!-- PROJECT 2: SMART-PACKET-ANALYZER -->
+        <div class="card">
+          <span class="project-type">Personal Project</span>
+          <h3 class="project-title">Smart-Packet-Analyzer</h3>
+          <div class="project-sub">AI-Powered Packet Analyzer</div>
+          <ul class="project-points">
+            <li>Built a live network packet capture and traffic inspection web application using FastAPI and Scapy.</li>
+            <li>Implemented real-time protocol distribution tracking, interactive Chart.js charts, and security risk-level indicators.</li>
+            <li>Integrated AI-assisted threat detection within a responsive dark/light mode interactive dashboard.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Scapy</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Chart.js</span>
+          </div>
+          <a href="https://github.com/Pushkar15062007/Smart-Packet-Analyzer" target="_blank" class="btn-outline">View on GitHub &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SKILLS SECTION
+         Add or remove skills by editing <span class="skill-pill">...</span>
+         Use class="skill-pill learning" for green "Currently Learning" badges.
+    ==================================================================== -->
+    <section id="skills">
+      <div class="section-header">
+        <div class="section-tag">Technical Stack</div>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+
+      <div class="skills-grid">
+        <!-- SKILL CATEGORY 1 -->
+        <div class="card">
+          <div class="skill-cat-title"><span></span>Networking &amp; Network Security</div>
+          <div class="tags">
+            <span class="skill-pill">OSI &amp; TCP/IP Models</span>
+            <span class="skill-pill">IPv4 Subnetting (CIDR)</span>
+            <span class="skill-pill">DNS / DHCP / ARP / SSH</span>
+            <span class="skill-pill">Packet Analysis (Wireshark)</span>
+          </div>
+        </div>
+
+        <!-- SKILL CATEGORY 2 -->
+        <div class="card">
+          <div class="skill-cat-title"><span></span>Languages, Security &amp; Dev Tools</div>
+          <div class="tags">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">Linux (CLI, auth.log Analysis)</span>
+            <span class="skill-pill">Cisco Packet Tracer</span>
+            <span class="skill-pill">Git &amp; GitHub</span>
+            <span class="skill-pill">VS Code</span>
+          </div>
+        </div>
+
+        <!-- SKILL CATEGORY 3 -->
+        <div class="card">
+          <div class="skill-cat-title"><span></span>Currently Learning</div>
+          <div class="tags">
+            <span class="skill-pill learning">Cisco IOS &amp; Firewall Auditing (iptables/UFW)</span>
+            <span class="skill-pill learning">Scapy</span>
+            <span class="skill-pill learning">CCNA Routing &amp; Switching (VLANs, OSPF)</span>
+            <span class="skill-pill learning">Nmap</span>
+            <span class="skill-pill learning">pfSense Firewall</span>
+            <span class="skill-pill learning">IDS/IPS (Snort)</span>
+            <span class="skill-pill learning">SIEM (Splunk / Wazuh)</span>
+            <span class="skill-pill learning">Bash Scripting</span>
+          </div>
+        </div>
+
+        <!-- SKILL CATEGORY 4 -->
+        <div class="card">
+          <div class="skill-cat-title"><span></span>Soft Skills</div>
+          <div class="tags">
+            <span class="skill-pill">Quick Learning</span>
+            <span class="skill-pill">Teamwork</span>
+            <span class="skill-pill">Communication</span>
+            <span class="skill-pill">Problem-Solving</span>
+            <span class="skill-pill">Adaptability</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         EDUCATION & ACHIEVEMENTS SECTION
+         Left card: Degree, college, and academic year
+         Right card: Certifications, simulations, and achievements
+    ==================================================================== -->
+    <section id="education">
+      <div class="section-header">
+        <div class="section-tag">Background &amp; Credentials</div>
+        <h2 class="section-title">Education &amp; Achievements</h2>
+      </div>
+
+      <div class="two-col">
+        <!-- EDUCATION CARD -->
+        <div class="card">
+          <div class="section-tag" style="margin-bottom: 10px;">Education</div>
+          <div class="edu-degree">Bachelor of Science in Computer Science</div>
+          <div class="edu-college">Pune Vidyarthi Griha's College of Science &amp; Technology, Mumbai</div>
+          <div class="edu-year">Currently Pursuing Third Year</div>
+        </div>
+
+        <!-- ACHIEVEMENTS CARD -->
+        <div class="card">
+          <div class="section-tag" style="margin-bottom: 12px;">Achievements</div>
+          <ul class="ach-list">
+            <li class="ach-item">
+              Completed Tata - Cybersecurity Analyst Job Simulation on Forage
+              <small>Issued Jul 2026 &bull; Credential ID: 6a62f4c45f68f584e52438b7</small>
+            </li>
+            <li class="ach-item">
+              Designed and built networking &amp; security projects (NetMind-AI and Smart-Packet-Analyzer) on GitHub.
+            </li>
+            <li class="ach-item">
+              Actively developing networking, Linux, and cybersecurity skills through hands-on labs and self-learning.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT SECTION
+         Update phone number, email, LinkedIn, or main GitHub URLs below
+    ==================================================================== -->
+    <section id="contact">
+      <div class="card contact-card">
+        <div>
+          <div class="section-tag">Get In Touch</div>
+          <h2 class="section-title" style="font-size: 24px; margin-bottom: 6px;">Contact Pushkar Avhad</h2>
+          <p style="color: var(--text-muted); font-size: 14px;">
+            Mumbai, Maharashtra &bull; +91 9987890615 &bull; pushkaravhad15@gmail.com
+          </p>
+        </div>
+        <div class="contact-links">
+          <!-- Opens Gmail compose directly in a new tab (works even without a Windows desktop Mail app) -->
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pushkaravhad15@gmail.com" target="_blank" class="btn-primary">Email Me &nearr;</a>
+          <button onclick="copyEmail()" id="copy-btn" class="btn-outline">Copy Email</button>
+          <a href="https://www.linkedin.com/in/pushkar-avhad-691160331/" target="_blank" class="btn-outline">LinkedIn</a>
+          <a href="https://github.com/Pushkar15062007" target="_blank" class="btn-outline">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+  ====================================================================== -->
+  <footer>
+    <div class="container">
+      &copy; 2026 Pushkar Avhad &bull; Network Engineering &amp; Security Portfolio
+    </div>
+  </footer>
+
+  <!-- EXTERNAL JAVASCRIPT: Cursor light effect & Copy Email handler are in script.js -->
+  <script src="script.js"></script>
+</body>
+</html>
